@@ -1,0 +1,2 @@
+Python is powerful.
+It is useful for AI and Machine Learning.
